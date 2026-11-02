@@ -1,0 +1,1 @@
+Proyecto académico — Compiladores (03307), Universidad Estatal a Distancia (UNED), Costa Rica. · Sergio Ignacio Saborío Segura · [github.com/nachosaborio/Mingol](https://github.com/nachosaborio/Mingol)
